@@ -12,6 +12,11 @@ license = { text = "MIT" }
 authors = [{ name = "Dan Mercede", email = "dan@danmercede.com" }]
 dependencies = []
 
+[project.urls]
+Homepage = "https://www.danmercede.com/works/mcp-context-budget/"
+Repository = "https://github.com/OrionArchitekton/mcp-context-budget"
+Issues = "https://github.com/OrionArchitekton/mcp-context-budget/issues"
+
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.6"]
 

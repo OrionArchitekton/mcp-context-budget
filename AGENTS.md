@@ -16,7 +16,7 @@ with explicit write gates.
 
 ## Authority Order
 
-1. `/home/orion/src/orion-estate/platform/orion-estate-audit/AGENTS.md`
+1. Estate doctrine at `platform/orion-estate-audit/AGENTS.md` from the Orion estate root (when present; standalone public checkouts follow rules 2-4)
 2. `README.md`
 3. `specs/`, `docs/`, and tests
 4. `pyproject.toml`, CLI source, and scripts
